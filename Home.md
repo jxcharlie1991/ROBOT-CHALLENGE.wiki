@@ -1,6 +1,5 @@
-This challenge is implemented by C#, and it allows multiple robots placed on the table. 
-
-## [See Code](https://github.com/jxcharlie1991/ROBOT-CHALLENGE)
+### [Back to ToyProject page](https://github.com/jxcharlie1991/ToyProject/wiki)
+### [See Code](https://github.com/jxcharlie1991/ROBOT-CHALLENGE)
 
 
 ## Description
